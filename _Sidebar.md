@@ -18,7 +18,7 @@
     
   - 二叉树
     
-  - [哈希表]([[哈希表 · ltyzzzxxx/Leetcode-Everyday Wiki · GitHub](https://github.com/ltyzzzxxx/Leetcode-Everyday/wiki/%E5%93%88%E5%B8%8C%E8%A1%A8)](https://github.com/ltyzzzxxx/Leetcode-Everyday/wiki/%E5%93%88%E5%B8%8C%E8%A1%A8))
+  - [[哈希表](https://github.com/ltyzzzxxx/Leetcode-Everyday/wiki/%E5%93%88%E5%B8%8C%E8%A1%A8)](https://github.com/ltyzzzxxx/Leetcode-Everyday/wiki/%E5%93%88%E5%B8%8C%E8%A1%A8)
     
   - 字典树
     
