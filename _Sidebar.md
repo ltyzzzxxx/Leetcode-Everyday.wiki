@@ -1,8 +1,10 @@
 ## 分类
 
+- [模拟题](https://github.com/ltyzzzxxx/Leetcode-Everyday/wiki/%E6%A8%A1%E6%8B%9F)
+
 - 数据结构
   
-  - 数组
+  - [数组](https://github.com/ltyzzzxxx/Leetcode-Everyday/wiki/%E6%95%B0%E7%BB%84)
     
   - 链表
     
