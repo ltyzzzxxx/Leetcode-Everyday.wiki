@@ -2,6 +2,8 @@
 
 - [模拟题](https://github.com/ltyzzzxxx/Leetcode-Everyday/wiki/%E6%A8%A1%E6%8B%9F)
 
+- [找规律](https://github.com/ltyzzzxxx/Leetcode-Everyday/wiki/%E6%89%BE%E8%A7%84%E5%BE%8B)
+
 - 数据结构
   
   - [数组](https://github.com/ltyzzzxxx/Leetcode-Everyday/wiki/%E6%95%B0%E7%BB%84)
