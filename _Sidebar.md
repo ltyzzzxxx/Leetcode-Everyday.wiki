@@ -32,7 +32,7 @@
     
   - [滑动窗口](https://github.com/ltyzzzxxx/Leetcode-Everyday/wiki/%E6%BB%91%E5%8A%A8%E7%AA%97%E5%8F%A3)
     
-  - 双指针
+  - [双指针](https://github.com/ltyzzzxxx/Leetcode-Everyday/wiki/%E5%8F%8C%E6%8C%87%E9%92%88)
     
   - 排序算法
     
