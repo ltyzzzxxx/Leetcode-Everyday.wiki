@@ -35,6 +35,8 @@
   - [双指针](https://github.com/ltyzzzxxx/Leetcode-Everyday/wiki/%E5%8F%8C%E6%8C%87%E9%92%88)
     
   - 排序算法
+
+  - [前缀和](https://github.com/ltyzzzxxx/Leetcode-Everyday/wiki/%E5%89%8D%E7%BC%80%E5%92%8C)
     
   - 回溯算法
     
