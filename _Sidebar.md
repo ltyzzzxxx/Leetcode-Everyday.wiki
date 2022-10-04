@@ -10,7 +10,7 @@
     
   - [链表](https://github.com/ltyzzzxxx/Leetcode-Everyday/wiki/%E9%93%BE%E8%A1%A8)
     
-  - 栈
+  - [栈](https://github.com/ltyzzzxxx/Leetcode-Everyday/wiki/%E6%A0%88)
     
   - 单调栈
     
