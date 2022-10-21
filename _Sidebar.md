@@ -12,7 +12,7 @@
     
   - [栈](https://github.com/ltyzzzxxx/Leetcode-Everyday/wiki/%E6%A0%88)
     
-  - 单调栈
+  - [单调栈](https://github.com/ltyzzzxxx/Leetcode-Everyday/wiki/%E5%8D%95%E8%B0%83%E6%A0%88)
     
   - 队列
     
